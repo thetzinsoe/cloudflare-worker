@@ -1,0 +1,6 @@
+name = "delicate-voice-ac7a"
+main = "src/index.js"
+compatibility_date = "2026-02-25"
+
+[observability]
+enabled = true
